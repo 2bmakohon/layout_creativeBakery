@@ -4,6 +4,10 @@
   height: 24px;
 
   &--menu {
-    background-image: url(../../images/320px/icons/Icon-menu.png);
+    background-image: url(../images/320px/icons/Icon-menu.png);
+  }
+
+  &--close {
+    background-image: url(../images/320px/icons/Icon-close.png);
   }
 }
