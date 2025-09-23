@@ -1,0 +1,14 @@
+.top-bar {
+  @include contentPaddingInline;
+
+  height: 64px;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+
+  &__logo {
+    display: flex;
+
+    @include hover(transform, scale(1.2) );
+  }
+}

@@ -1,6 +1,21 @@
-@mixin hover($_property, $_toValue) {
-  transition: #{$_property} 0.3s;
+@mixin onTablet {
+   @media (min-width:768px) {
+    @content;
+  }
+}
+
+@mixin contentPaddingInline(){
+  padding-inline: 16px;
+
+  @include onTablet {
+    padding-inline: 44px;
+  }
+}
+
+@mixin hover($property, $toValue) {
+  transition: #{$property} 0.3s;
+
   &:hover {
-    #{$_property}: $_toValue;
+    #{$property}: $toValue;
   }
 }

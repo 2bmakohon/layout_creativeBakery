@@ -3,6 +3,8 @@
   width: 24px;
   height: 24px;
 
+  @include hover(transform, scale(1.2) );
+
   &--menu {
     background-image: url(../images/320px/icons/Icon-menu.png);
   }

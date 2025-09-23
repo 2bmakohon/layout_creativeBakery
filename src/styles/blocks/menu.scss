@@ -1,18 +1,11 @@
-.top-bar {
-  padding-left: 16px;
-  padding-right: 20px;
-  height: 64px;
-  align-items: center;
-  display: flex;
-  justify-content: space-between;
-}
-
 .menu {
   height: 100vh;
   box-sizing: border-box;
   background-color: #ffeefc;
 
   &__content {
+      @include contentPaddingInline;
+
     display: flex;
     justify-content: center;
     align-items: center;
