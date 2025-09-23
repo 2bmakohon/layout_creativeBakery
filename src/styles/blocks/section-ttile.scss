@@ -1,0 +1,39 @@
+.section-title {
+  margin: 0;
+
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 85%;
+  letter-spacing: -5%;
+  text-transform: uppercase;
+  color: $titleAndButton-color;
+
+  @include onTablet {
+    font-size: 56px;
+  }
+
+  @include onDesctop {
+    font-size: 72px;
+  }
+
+  &-products {
+    margin-top: 64px;
+  }
+
+  &-about-us {
+    margin-top: 72px;
+  }
+
+  &-blog {
+    margin-top: 64px;
+  }
+}
+
+.section-description {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -1%;
+  color: #1C1A26;
+}
+
